@@ -73,6 +73,8 @@ sh build.sh          # 产出 链接整理-<version>.zip
 
 zip 里只有 `index.html`，符合小米浏览器互动应用的提交规格（纯前端静态资源、无服务端脚本）。
 
+`build.sh` 需要 `zip` 命令：macOS / Linux 自带；Windows 用 Git Bash，或 `winget install GnuWin32.Zip`。
+
 ## 📄 许可
 
 [MIT](LICENSE) —— 随便用、随便改，保留版权声明即可。

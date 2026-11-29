@@ -73,6 +73,8 @@ sh build.sh          # produces link-tidy-<version>.zip
 
 The zip contains only `index.html`, matching the submission spec (pure static front-end, no server scripts).
 
+`build.sh` needs the `zip` command: bundled with macOS / Linux; on Windows use Git Bash, or `winget install GnuWin32.Zip`.
+
 ## 📄 License
 
 [MIT](LICENSE) — use it, change it, just keep the copyright notice.

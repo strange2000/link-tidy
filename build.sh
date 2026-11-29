@@ -2,6 +2,11 @@
 # 把 index.html 打成可提交的小米浏览器互动应用 zip。
 # 用法：sh build.sh
 set -e
+
+command -v zip > /dev/null 2>&1 || {
+  echo "需要 zip 命令：macOS / Linux 自带；Windows 用 Git Bash，或 winget install GnuWin32.Zip" >&2
+  exit 1
+}
 cd "$(dirname "$0")" || exit 1
 
 [ -f index.html ] || { echo "缺少 index.html"; exit 1; }

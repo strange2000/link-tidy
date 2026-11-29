@@ -8,6 +8,10 @@
 - 赛道：互动应用 · 个性工具
 - 提交版本：**0.1.0**（`链接整理-0.1.0.zip`，5.2 KB）
 
+## 仓库（未发版）
+- `build.sh` 在缺 `zip` 命令时给出可直接照做的提示（原先只报 `command not found`）
+- README（中英）注明打包依赖 `zip`：macOS / Linux 自带，Windows 用 Git Bash 或 `winget install GnuWin32.Zip`
+
 ## 0.1.0 — 首版
 
 - 支持 9 种网盘识别：夸克 / 百度 / 阿里云盘 / UC / 115 / 天翼 / 迅雷 / 123 / PikPak
