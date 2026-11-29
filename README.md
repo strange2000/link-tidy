@@ -15,6 +15,7 @@
 <a href="#"><img src="https://img.shields.io/badge/platform-%E5%B0%8F%E7%B1%B3%E6%B5%8F%E8%A7%88%E5%99%A8%20%C2%B7%20%E4%BA%92%E5%8A%A8%E5%BA%94%E7%94%A8-2f6feb?style=for-the-badge" alt="platform"></a>
 <a href="#-隐私"><img src="https://img.shields.io/badge/%E4%B8%8D%E8%81%94%E7%BD%91-%E7%BA%AF%E6%9C%AC%E5%9C%B0-2dd4bf?style=for-the-badge" alt="offline"></a>
 <a href="#"><img src="https://img.shields.io/badge/size-13%20KB-c85cff?style=for-the-badge" alt="size"></a>
+<a href="https://github.com/strange2000/link-tidy/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/strange2000/link-tidy/check.yml?style=for-the-badge&amp;label=check" alt="check"></a>
 </p>
 
 <p><b>把聊天记录里散落的网盘分享链接，整理成一份能直接用的清单。</b><br>

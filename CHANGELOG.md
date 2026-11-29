@@ -9,6 +9,7 @@
 - 提交版本：**0.1.0**（`链接整理-0.1.0.zip`，5.2 KB）
 
 ## 仓库（未发版）
+- 新增仓库自检 `tools/check.mjs` + GitHub Actions（`.github/workflows/check.yml`）：规则表条数 ↔ README 的「共 N 种」、「纯本地」不许出现 fetch/XHR/外链、中英互链、体积声明；失败只标红，不改文件不自动提交
 - 新增 `docs/social-preview.png`（1280×640 社交预览图，界面截图取自真实运行结果）
 - `build.sh` 在缺 `zip` 命令时给出可直接照做的提示（原先只报 `command not found`）
 - README（中英）注明打包依赖 `zip`：macOS / Linux 自带，Windows 用 Git Bash 或 `winget install GnuWin32.Zip`
