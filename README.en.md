@@ -13,6 +13,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3da639?style=for-the-badge" alt="MIT"></a>
 <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.0-ff8f2e?style=for-the-badge" alt="0.1.0"></a>
 <a href="#"><img src="https://img.shields.io/badge/platform-Mi%20Browser%20%C2%B7%20web%20app-2f6feb?style=for-the-badge" alt="platform"></a>
+<br>
 <a href="#-privacy"><img src="https://img.shields.io/badge/offline-no%20network-2dd4bf?style=for-the-badge" alt="offline"></a>
 <a href="#"><img src="https://img.shields.io/badge/size-13%20KB-c85cff?style=for-the-badge" alt="size"></a>
 <a href="https://github.com/strange2000/link-tidy/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/strange2000/link-tidy/check.yml?style=for-the-badge&amp;label=check" alt="check"></a>
