@@ -4,3 +4,6 @@
 # 临时
 .DS_Store
 Thumbs.db
+
+# 截图用的注入副本（不随仓库发布）
+_demo.html
