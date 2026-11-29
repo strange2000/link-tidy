@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="link-tidy — 把散落在聊天记录里的网盘链接，整理成一份能直接用的清单" width="100%">
+
 <h1>🔗 链接整理 · Link Tidy</h1>
 
 <p>

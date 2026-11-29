@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="link-tidy — scattered netdisk links, in and out as one usable list" width="100%">
+
 <h1>🔗 Link Tidy</h1>
 
 <p>
